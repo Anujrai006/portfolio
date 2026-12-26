@@ -1,0 +1,4 @@
+server/.env
+server/messages.db
+__pycache__/
+.venv/
